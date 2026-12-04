@@ -1,0 +1,10 @@
+// Starlight Voyager — shots.json: the four staged scenes and their URLs.
+// The screenshots in screenshots/ were taken from these exact URLs in a
+// desktop Chrome window of 1280x800. No seed parameter: the scenes use the
+// game's default seed, so the screenshots show the real first-launch game.
+[
+  { "name": "1-start.jpg", "query": "?shot=start" },
+  { "name": "2-explore.jpg", "query": "?shot=explore" },
+  { "name": "3-docked.jpg", "query": "?shot=docked" },
+  { "name": "4-win.jpg", "query": "?shot=win" }
+]
